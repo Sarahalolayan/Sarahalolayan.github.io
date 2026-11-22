@@ -15,3 +15,9 @@ var GOATCOUNTER_CODE = '';
 // Calculator leads: the Google Apps Script web app URL (see _src/leads-apps-script.gs).
 // Empty = the "email me the report" form just opens the visitor's own email app.
 var LEADS_ENDPOINT = '';
+
+// Calculator usage counter: counts each browser once, the first time someone moves a slider or picks an industry.
+// The number is shown under the result only once it reaches CALC_SHOW_FROM.
+var CALC_COUNTER = 'https://abacus.jasoncameron.dev';
+var CALC_COUNTER_KEY = 'agentiq-site/calc-uses';
+var CALC_SHOW_FROM = 50;

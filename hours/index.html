@@ -144,6 +144,9 @@
   footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   footer a:hover{color:var(--accent)}
 
+  .uses{font-size:14px;color:var(--ink-2);display:flex;align-items:center;gap:8px}
+  .uses b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .uses[hidden]{display:none}
   .dock{display:none}
   @media (max-width:900px){
     .layout,.cta{grid-template-columns:minmax(0,1fr)}
@@ -253,6 +256,7 @@
         <div class="stat roi"><span>العائد على الاستثمار</span><b class="num gt" id="r-roi">0</b><small id="r-pay">كل ريال يرجع لك</small></div>
       </div>
       <p class="note">أرقام تقديرية ومتحفّظة: الأتمتة لا تشيل كل الشغل، فنحسب فقط النسبة اللي تختارها، ونفترض أن الأخطاء تقل بنفس النسبة، و4.33 أسبوع في الشهر و8 ساعات لليوم. النتيجة الفعلية نحسبها معك بعد الاستشارة.</p>
+      <p class="uses" id="uses" hidden></p>
     </section>
   </div>
 
@@ -377,6 +381,28 @@
   // count WhatsApp clicks once visitor statistics are switched on
   document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[href*="wa.me"]'); if (!a) return;
     try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'click/whatsapp:/hours/', title: 'click', event: true }); } catch (err) {} });
+})();
+</script>
+<script>
+// usage counter (see assets/agentiq-config.js)
+(function(){
+  var box = document.getElementById('uses');
+  function api(op){ return window.CALC_COUNTER ? fetch(CALC_COUNTER + '/' + op + '/' + CALC_COUNTER_KEY).then(function(r){ return r.json(); }) : Promise.reject(); }
+  function show(v){
+    if (typeof v !== 'number' || v < (window.CALC_SHOW_FROM || 0)) return;
+    var n = v.toLocaleString('ar-SA-u-nu-latn');
+    box.innerHTML = 'استفاد من الحاسبة <b>' + n + '</b> شخص'; box.hidden = false;
+  }
+  function counted(){ try { return localStorage.getItem('calcCounted') === '1'; } catch (e) { return false; } }
+  window.addEventListener('load', function(){ api('get').then(function(d){ show(d.value); }).catch(function(){}); });
+  function hit(e){
+    if (!e.isTrusted || counted()) return;
+    try { localStorage.setItem('calcCounted', '1'); } catch (err) {}
+    api('hit').then(function(d){ show(d.value); }).catch(function(){});
+    document.removeEventListener('input', hit, true); document.removeEventListener('click', onInd, true);
+  }
+  function onInd(e){ if (e.target.closest && e.target.closest('.ind')) hit(e); }
+  if (!counted()) { document.addEventListener('input', function(e){ if (e.target.type === 'range') hit(e); }, true); document.addEventListener('click', onInd, true); }
 })();
 </script>
 </body>
