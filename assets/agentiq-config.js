@@ -20,4 +20,4 @@ var LEADS_ENDPOINT = '';
 // The number is shown under the result only once it reaches CALC_SHOW_FROM.
 var CALC_COUNTER = 'https://abacus.jasoncameron.dev';
 var CALC_COUNTER_KEY = 'agentiq-site/calc-uses';
-var CALC_SHOW_FROM = 1;
+var CALC_SHOW_FROM = 50;
