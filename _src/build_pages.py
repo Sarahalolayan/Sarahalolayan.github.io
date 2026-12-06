@@ -155,7 +155,7 @@ def nav_ar(current=''):
 <nav class="nav"><div class="wrap nav-in">
   <a class="brand" href="/" aria-label="Agentiq، الصفحة الرئيسية">{MARK}<span lang="en">Agentiq</span></a>
   <div class="links" id="links">{links}</div>
-  <div class="nav-r"><a class="lang" href="/en/" lang="en" hreflang="en">EN</a><a class="btn primary sm" href="/#contact">ابدأ مشروعك</a>
+  <div class="nav-r"><a class="lang" href="/en/" lang="en" hreflang="en">EN</a><a class="btn primary sm" href="/#cta">ابدأ مشروعك</a>
     <button class="icon-btn" id="theme" type="button" aria-label="تبديل الوضع الفاتح والداكن">{MOON}</button>
     <button class="icon-btn menu-btn" id="menu" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="links">{BURGER}</button></div>
 </div></nav>'''
