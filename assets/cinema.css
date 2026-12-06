@@ -27,11 +27,11 @@ h1,h2,h3,.block-head h2,.panel h2,.intro h1{font-family:"Tajawal","IBM Plex Sans
 .eyebrow{color:var(--accent)}
 .nav{background:color-mix(in srgb,var(--bg) 86%,transparent)!important;border-bottom:1px solid var(--line)!important;backdrop-filter:blur(10px)}
 .brand{font-family:"Readex Pro",sans-serif}
-.brand .mark{background:linear-gradient(120deg,#00A890,#5B4BFF)!important;color:#fff!important;border:0}
+.brand .mark{background:linear-gradient(120deg,#00806E,#5B4BFF)!important;color:#fff!important;border:0}
 .motion-btn{display:none!important}
-.nav .btn.primary,.nav-cta{background:linear-gradient(120deg,#00A890,#5B4BFF)!important;color:#fff!important;border:0!important}
+.nav .btn.primary,.nav-cta{background:linear-gradient(120deg,#00806E,#5B4BFF)!important;color:#fff!important;border:0!important}
 .btn,.panel,.card,.service,.lab,.box,.kpi,.task,.alert,.ci,.goal,.promo,.mini,.opslog,.roi-out,.node,.tab,.cost,.save,.periods,.stepper,.talk,.k,.levels,.empty,.equiv,.seg,.del,.icon-btn,.preset,.chip{border-radius:12px}
-.btn.primary,.send{background:linear-gradient(120deg,#00A890,#5B4BFF);border:0;color:#fff}
+.btn.primary,.send{background:linear-gradient(120deg,#00806E,#5B4BFF);border:0;color:#fff}
 .btn.primary:hover{filter:brightness(1.08)}
 .chip[aria-pressed="true"],.chip[aria-selected="true"]{background:#5B4BFF;color:#fff;border-color:#5B4BFF}
 .contact,.talk{background:linear-gradient(135deg,#5B4BFF,#3A2A9E)!important;color:#fff!important;border:0}

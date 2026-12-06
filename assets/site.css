@@ -2,9 +2,9 @@
 [hidden]{display:none!important}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 :root{
-  --bg:#F7F8FC; --surface:#FFFFFF; --sunk:#EEF0F8; --ink:#1A1B2E; --ink-2:#4F5374; --muted:#6B7090; --line:#E6E8F2; --grid:#EEF0F8;
+  --bg:#F7F8FC; --surface:#FFFFFF; --sunk:#EEF0F8; --ink:#1A1B2E; --ink-2:#4F5374; --muted:#5F6485; --line:#E6E8F2; --grid:#EEF0F8;
   --accent:#5B4BFF; --accent-ink:#FFFFFF; --accent-soft:#ECEBFF; --mint:#ECEBFF; --deep:#5B4BFF; --deep-2:#00A890;
-  --grad:linear-gradient(120deg,#00A890 0%,#5B4BFF 100%);
+  --grad:linear-gradient(120deg,#00806E 0%,#5B4BFF 100%);
   --f-display:"Tajawal","IBM Plex Sans Arabic",Tahoma,sans-serif;
   --f-body:"Tajawal","IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;
   --f-data:"Tajawal","IBM Plex Sans Arabic",sans-serif;
@@ -14,11 +14,11 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0F1020; --surface:#181A2E; --sunk:#20223A; --ink:#F3F4FF; --ink-2:#C3C7E4; --muted:#9AA0C3; --line:#2A2D4A; --grid:#20223A;
   --accent:#A49CFF; --accent-ink:#0F1020; --accent-soft:#24234A; --mint:#24234A; --deep:#5B4BFF; --deep-2:#00A890;
-  --grad:linear-gradient(120deg,#00A890 0%,#5B4BFF 100%); --shadow:none; color-scheme:dark}}
+  --grad:linear-gradient(120deg,#00806E 0%,#5B4BFF 100%); --shadow:none; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0F1020; --surface:#181A2E; --sunk:#20223A; --ink:#F3F4FF; --ink-2:#C3C7E4; --muted:#9AA0C3; --line:#2A2D4A; --grid:#20223A;
   --accent:#A49CFF; --accent-ink:#0F1020; --accent-soft:#24234A; --mint:#24234A; --deep:#5B4BFF; --deep-2:#00A890;
-  --grad:linear-gradient(120deg,#00A890 0%,#5B4BFF 100%); --shadow:none; color-scheme:dark}
+  --grad:linear-gradient(120deg,#00806E 0%,#5B4BFF 100%); --shadow:none; color-scheme:dark}
 html[lang="en"]{--f-body:"Tajawal",system-ui,"Segoe UI",sans-serif;--f-display:"Tajawal",system-ui,sans-serif}
 
 *{box-sizing:border-box}
