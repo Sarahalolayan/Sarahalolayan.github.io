@@ -231,9 +231,9 @@
         <span class="hint">Tasks with the same steps every time can be automated the most.</span>
       </div>
       <div class="field">
-        <div class="f-top"><label for="inv">Estimated automation cost (one-off)</label><output for="inv" id="o-inv"></output></div>
-        <input type="range" id="inv" min="3000" max="150000" step="1000">
-        <span class="hint">An estimate for the return. We set the real cost with you in the consultation.</span>
+        <div class="f-top"><label for="inv">Automation cost (one-off)</label><output for="inv" id="o-inv"></output></div>
+        <input type="range" id="inv" min="900" max="30000" step="100">
+        <span class="hint">Our plans: Starter SAR 900 · Growth SAR 3,000 · Complete SAR 5,200</span>
       </div>
     </section>
 
@@ -299,11 +299,11 @@
 
   // typical starting numbers per field of work
   const PRESETS = {
-    store:    { emp: 3,  hrs: 10, rate: 40, err: 6,  errc: 100, auto: 45, inv: 20000 },
-    clinic:   { emp: 4,  hrs: 8,  rate: 50, err: 4,  errc: 200, auto: 40, inv: 22000 },
-    realty:   { emp: 4,  hrs: 8,  rate: 55, err: 3,  errc: 300, auto: 40, inv: 20000 },
-    food:     { emp: 5,  hrs: 5,  rate: 30, err: 8,  errc: 60,  auto: 35, inv: 15000 },
-    services: { emp: 6,  hrs: 8,  rate: 60, err: 5,  errc: 250, auto: 45, inv: 30000 },
+    store:    { emp: 3,  hrs: 10, rate: 40, err: 6,  errc: 100, auto: 45, inv: 3000 },
+    clinic:   { emp: 4,  hrs: 8,  rate: 50, err: 4,  errc: 200, auto: 40, inv: 3000 },
+    realty:   { emp: 4,  hrs: 8,  rate: 55, err: 3,  errc: 300, auto: 40, inv: 3000 },
+    food:     { emp: 5,  hrs: 5,  rate: 30, err: 8,  errc: 60,  auto: 35, inv: 900 },
+    services: { emp: 6,  hrs: 8,  rate: 60, err: 5,  errc: 250, auto: 45, inv: 5200 },
   };
   const ids = ['emp', 'hrs', 'rate', 'err', 'errc', 'auto', 'inv'];
   const el = Object.fromEntries(ids.map((k) => [k, $('#' + k)]));

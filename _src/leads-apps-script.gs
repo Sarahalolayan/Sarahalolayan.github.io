@@ -37,7 +37,7 @@ function doPost(e) {
 
   const n = (k, lo, hi) => Math.min(hi, Math.max(lo, Number(p[k]) || 0));
   const v = { emp: n('emp', 1, 50), hrs: n('hrs', 1, 40), rate: n('rate', 20, 300), err: n('err', 0, 100),
-              errc: n('errc', 0, 2000), auto: n('auto', 10, 90), inv: n('inv', 3000, 150000) };
+              errc: n('errc', 0, 2000), auto: n('auto', 10, 90), inv: n('inv', 900, 30000) };
   const ind = Object.prototype.hasOwnProperty.call(INDUSTRY, p.industry) ? p.industry : 'custom';
   const en = p.lang === 'en';
   const page = String(p.page || '').slice(0, 40).replace(/^[=+\-@]/, "'");
