@@ -148,7 +148,7 @@ def head(lang, title, desc, path, alt_path=None, extra=''):
 <body>'''
 
 def nav_ar(current=''):
-    items = [('/#services', 'الخدمات'), ('/#work', 'أعمالنا'), ('/hours/', 'احسب التوفير'), ('/#faq', 'الأسئلة')]
+    items = [('/#services', 'الخدمات'), ('/#pricing', 'الأسعار'), ('/#work', 'أعمالنا'), ('/hours/', 'احسب التوفير'), ('/#faq', 'الأسئلة')]
     links = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <nav class="nav"><div class="wrap nav-in">

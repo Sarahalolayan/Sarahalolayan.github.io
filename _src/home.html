@@ -333,7 +333,7 @@
   .pl .btn{justify-self:start;margin-top:4px}
   .top-promo{display:block;text-align:center;padding:7px 12px;font-size:14.5px;font-weight:700;color:#fff;background:var(--grad)}
   .top-promo:hover{filter:brightness(1.08)}
-  .promo-over .top-promo,.promo-over .promo,.promo-over .pl .pr b{display:none}
+  .promo-over .top-promo,.promo-over .promo,.promo-over .pl .pr b:not(.keep){display:none}
   .promo-over .pl .pr s{text-decoration:none;color:var(--accent);font-size:30px;font-weight:800;line-height:1.1}
 </style>
 </head>
@@ -419,7 +419,7 @@
    <rect x="250" y="180" width="96" height="28" rx="14" fill="#5B4BFF"/><text x="298" y="199" text-anchor="middle" font-size="13" fill="#fff" font-weight="600" font-family="IBM Plex Sans Arabic">احجز الآن</text>
    <rect x="120" y="184" width="70" height="8" rx="4" fill="#E3E0F0"/><rect x="120" y="198" width="50" height="8" rx="4" fill="#E3E0F0"/>
    <rect x="34" y="96" width="86" height="168" rx="16" fill="#1E1B33"/><rect x="40" y="104" width="74" height="152" rx="11" fill="#fff"/><rect x="46" y="116" width="62" height="50" rx="6" fill="url(#skyL)"/><rect x="46" y="174" width="50" height="6" rx="3" fill="#E3E0F0"/><rect x="46" y="186" width="38" height="6" rx="3" fill="#E3E0F0"/><rect x="46" y="230" width="62" height="16" rx="8" fill="#5B4BFF"/></svg>
-        <div class="body"><h3>مواقع وصفحات حجز</h3><p>موقع عربي بهويتك يحوّل الزائر إلى طلب.</p><ul><li>تصميم خاص يعمل على الجوال</li><li>معرض لأعمالك</li><li>حجز وطلب سعر عبر واتساب</li></ul><span class="go">التفاصيل ←</span></div></a>
+        <div class="body"><h3>مواقع وصفحات حجز</h3><p>موقع عربي بهويتك يحوّل الزائر إلى طلب.</p><ul><li>موقع عادي أو ثلاثي الأبعاد 3D</li><li>معرض لأعمالك</li><li>حجز وطلب سعر عبر واتساب</li></ul><span class="go">التفاصيل ←</span></div></a>
       <a href="/services/process/"><svg class="illo" viewBox="0 0 400 300" aria-hidden="true"><path d="M340 150 H300 M240 150 H220 M180 150 H160 V100 H140 M160 150 V200 H140 M80 100 H60 V150 M80 200 H60 V150 H46" fill="none" stroke="#D8D3EC" stroke-width="3"/>
    <circle cx="354" cy="150" r="14" fill="#fff" stroke="#5B47E0" stroke-width="3"/>
    <rect x="240" y="126" width="60" height="48" rx="10" fill="#fff" stroke="#E3E0F0"/><text x="270" y="155" text-anchor="middle" font-size="13" fill="#17152B" font-family="IBM Plex Sans Arabic">طلب</text>
@@ -533,7 +533,8 @@
       <article class="pl"><h3>نظام نقاط الولاء</h3><p>نقاط ومكافآت لعملائك بدون بطاقات ورقية</p><div class="pr"><s class="num">1,500</s><b class="num">1,200</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%86%D8%B8%D8%A7%D9%85%20%D9%86%D9%82%D8%A7%D8%B7%20%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%A1%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
       <article class="pl"><h3>شاشات متابعة الأرقام</h3><p>مبيعاتك وطلباتك في شاشة وحدة تتحدّث وحدها</p><div class="pr"><s class="num">1,500</s><b class="num">1,200</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA%20%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
       <article class="pl"><h3>أتمتة المهام المتكررة</h3><p>لكل سير عمل، والمشروع المتكامل من 4,800</p><div class="pr"><s class="num">1,500</s><b class="num">1,200</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%AA%D9%85%D8%AA%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B1%D8%B1%D8%A9%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
-      <article class="pl"><h3>مواقع وصفحات حجز</h3><p>موقع عربي وإنجليزي بهويتك، يعمل على الجوال</p><div class="pr"><s class="num">3,000</s><b class="num">2,400</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D9%88%D8%A7%D9%82%D8%B9%20%D9%88%D8%B5%D9%81%D8%AD%D8%A7%D8%AA%20%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
+      <article class="pl"><h3>موقع إلكتروني</h3><p>موقع تعريفي عربي بهويتك، يعمل على الجوال ومربوط بواتساب</p><div class="pr"><b class="num keep">950</b><small>ر.س · سعر نهائي</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D8%A8%D8%B3%D8%B9%D8%B1%20950" target="_blank" rel="noopener">اطلب الخدمة</a></article>
+      <article class="pl"><h3>موقع ثلاثي الأبعاد 3D</h3><p>موقع بتصميم ثلاثي الأبعاد وحركة تلفت الانتباه وتميّزك عن غيرك</p><div class="pr"><b class="num keep">2,500</b><small>ر.س · سعر نهائي</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D9%88%D9%82%D8%B9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%203D%20%D8%A8%D8%B3%D8%B9%D8%B1%202%2C500" target="_blank" rel="noopener">اطلب الخدمة</a></article>
       <article class="pl"><h3>تنظيم الإجراءات والصلاحيات</h3><p>خطوات عمل واضحة يعرف فيها كل شخص دوره</p><div class="pr"><s class="num">3,000</s><b class="num">2,400</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
     </div>
     <div class="extras">
@@ -541,7 +542,7 @@
       <div><b>خذ 3 خدمات أو أكثر</b>نجهّز لك عرض مجمّع بسعر واحد</div>
       <div><b>ضمان إصلاح 3 أشهر</b>مجاناً مع كل خدمة</div>
     </div>
-    <p class="p-note">الأسعار نهائية، والخصم على سعر الإعداد ولا يشمل التشغيل الشهري. رسوم محادثات واتساب (Meta) والدومين وخدمات الذكاء الاصطناعي تدفعها للجهة مباشرة حسب استخدامك، ونوضح تقديرها قبل البدء.</p>
+    <p class="p-note">الأسعار نهائية، والخصم على سعر الإعداد ولا يشمل التشغيل الشهري ولا أسعار المواقع. رسوم محادثات واتساب (Meta) والدومين وخدمات الذكاء الاصطناعي تدفعها للجهة مباشرة حسب استخدامك، ونوضح تقديرها قبل البدء.</p>
   </section>
 <section id="work">
     <div class="head"><div><span class="eyebrow">جرّبها بنفسك</span><h2>أعمالنا</h2></div>
