@@ -1092,7 +1092,7 @@ main#top > *:not(#lab):not(.lab-next){display:none!important}
     const W=640,H=250,L=48,R=10,T=12,B=28,cw=W-L-R,ch=H-T-B,hNow=Math.floor(simMin/60);
     const max=niceMax(Math.max(...yesterday,...today)*1.05), y=v=>T+ch-(v/max)*ch, bw=cw/24, x=i=>L+cw-(i+1)*bw;
     let s='';
-    for(let t=0;t<=4;t++){ const v=max*t/4,yy=y(v); s+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="var(--grid)"/><text x="${L-6}" y="${yy+4}" text-anchor="end">${fmt(v)}</text>`; }
+    for(let t=0;t<=4;t++){ const v=max*t/4,yy=y(v); s+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="var(--grid)"/><text x="${L-6}" y="${yy+4}" text-anchor="start">${fmt(v)}</text>`; }
     for(let i=0;i<=hNow;i++){ const v=today[i]; if(v<=0) continue; const yy=y(v);
       s+=`<path d="M${x(i)+3},${T+ch} V${yy+3} q0,-3 3,-3 H${x(i)+bw-6} q3,0 3,3 V${T+ch} Z" fill="var(--accent)" opacity="${i===hNow?1:.55}"><title>${pad(i)}:00 · ${fmt(v)} ر.س</title></path>`; }
     s+=`<polyline points="${yesterday.map((v,i)=>`${x(i)+bw/2},${y(v)}`).join(' ')}" fill="none" stroke="var(--ghost)" stroke-width="2" stroke-dasharray="5 4"/>`;
