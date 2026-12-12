@@ -275,6 +275,49 @@
     .cta{padding:22px}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  /* ---------- 3D layer ---------- */
+  :root{--d3-hi:rgba(255,255,255,.9);--d3-sh:0 1px 1px rgba(26,27,46,.04),0 6px 12px -4px rgba(26,27,46,.08),0 22px 40px -14px rgba(60,50,160,.20)}
+  [data-theme=dark]{--d3-hi:rgba(255,255,255,.07);--d3-sh:0 1px 1px rgba(0,0,0,.3),0 10px 18px -6px rgba(0,0,0,.45),0 28px 50px -18px rgba(91,75,255,.35)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--d3-hi:rgba(255,255,255,.07);--d3-sh:0 1px 1px rgba(0,0,0,.3),0 10px 18px -6px rgba(0,0,0,.45),0 28px 50px -18px rgba(91,75,255,.35)}}
+  .card,.svc a,.plan,.stat,.cta,.faq details,.work .shot{box-shadow:inset 0 1px 0 var(--d3-hi),var(--d3-sh)}
+  .svc,.plans{perspective:1100px}
+  .svc a,.plan{transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0)}
+  .svc a:hover,.plan:hover{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px);box-shadow:inset 0 1px 0 var(--d3-hi),var(--d3-sh),0 40px 60px -30px rgba(60,50,160,.35)}
+  .svc .illo{transform:translateZ(30px)}
+  .svc a::after,.plan::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.22),transparent 55%);opacity:0;transition:opacity .3s}
+  .svc a{position:relative}
+  .svc a:hover::after,.plan:hover::after{opacity:1}
+  .btn{box-shadow:inset 0 1px 0 var(--d3-hi),0 2px 0 var(--line),0 6px 14px -6px rgba(26,27,46,.18);transition:transform .15s,box-shadow .15s,filter .15s}
+  .btn.grad{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 0 rgba(0,0,0,.18),0 4px 0 #3b2fc4,0 10px 22px -8px rgba(91,75,255,.6)}
+  .btn:active{transform:translateY(2px)}
+  .btn.grad:active{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 0 #3b2fc4,0 4px 10px -6px rgba(91,75,255,.6)}
+  .hero-num{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 24px 50px -20px rgba(91,75,255,.65)}
+  .plan .price b,.hero-num b{text-shadow:0 2px 0 rgba(0,0,0,.08),0 8px 20px rgba(91,75,255,.25)}
+  /* hero 3D scene */
+  .intro{position:relative}
+  .scene{display:none}
+  @media (min-width:1000px){
+    .intro{max-width:none;grid-template-columns:minmax(0,700px) 1fr;column-gap:30px}
+    .intro>*:not(.scene){grid-column:1}
+    .scene{display:block;grid-column:2;grid-row:1/span 4;align-self:center;height:420px;padding-top:70px;padding-inline-end:80px;perspective:1100px}
+  }
+  .stage{position:relative;width:260px;height:270px;margin-inline:auto;transform-style:preserve-3d;transform:rotateX(calc(22deg + var(--sy,0deg))) rotateY(calc(-26deg + var(--sx,0deg))) rotateZ(6deg);transition:transform .5s cubic-bezier(.2,.8,.2,1);animation:d3float 7s ease-in-out infinite}
+  @keyframes d3float{50%{translate:0 -12px}}
+  .lyr{position:absolute;border-radius:20px;transform-style:preserve-3d;font-family:var(--f)}
+  .lyr.base{inset:0;background:var(--surface);border:1px solid var(--card-border);box-shadow:inset 0 1px 0 var(--d3-hi),0 40px 70px -30px rgba(60,50,160,.45);padding:22px;display:grid;align-content:end;gap:8px}
+  .lyr.base .bars{display:flex;align-items:end;gap:10px;height:130px}
+  .lyr.base .bars i{flex:1;border-radius:6px 6px 3px 3px;background:var(--grad);opacity:.85}
+  .lyr.base .ln{height:9px;border-radius:5px;background:var(--sunk)}
+  .lyr.pts{width:190px;top:-40px;inset-inline-start:-40px;padding:16px 18px;background:var(--grad);color:#fff;transform:translateZ(90px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 30px 40px -20px rgba(40,30,140,.6)}
+  .lyr.pts small{display:block;font-size:13px;opacity:.9}
+  .lyr.pts b{font-size:30px;font-weight:800;line-height:1.1}
+  .lyr.pts .dots{display:flex;gap:6px;margin-top:8px}.lyr.pts .dots i{width:16px;height:16px;border-radius:50%;background:#fff}.lyr.pts .dots i.o{background:none;border:2px solid rgba(255,255,255,.7)}
+  .lyr.msg{bottom:-10px;inset-inline-end:-50px;width:180px;padding:12px 14px;background:var(--surface);border:1px solid var(--card-border);transform:translateZ(150px);box-shadow:inset 0 1px 0 var(--d3-hi),0 30px 40px -18px rgba(26,27,46,.35);font-size:14px;font-weight:700;color:var(--ink)}
+  .lyr.msg span{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+  .lyr.msg::before{content:"";position:absolute;top:14px;inset-inline-start:-6px;width:12px;height:12px;background:inherit;border:inherit;border-width:0 0 1px 1px;transform:rotate(45deg)}
+  .lyr.qr{width:74px;height:74px;bottom:40px;inset-inline-start:-34px;background:#fff;border-radius:14px;transform:translateZ(60px);box-shadow:0 20px 30px -14px rgba(26,27,46,.4);background-image:linear-gradient(#17152B 0 0),linear-gradient(#17152B 0 0),linear-gradient(#17152B 0 0),repeating-linear-gradient(90deg,#17152B 0 6px,transparent 6px 12px);background-size:20px 20px,20px 20px,20px 20px,34px 6px;background-position:10px 10px,44px 10px,10px 44px,36px 50px;background-repeat:no-repeat}
+  @media (prefers-reduced-motion:reduce){.stage{animation:none}.svc a,.plan{transform:none!important}}
 </style>
 </head>
 <body>
@@ -291,6 +334,12 @@
 
 <main class="wrap" id="main">
   <div class="intro">
+    <div class="scene" aria-hidden="true"><div class="stage" id="stage">
+      <div class="lyr base"><div class="bars"><i style="height:38%"></i><i style="height:55%"></i><i style="height:47%"></i><i style="height:72%"></i><i style="height:64%"></i><i style="height:92%"></i></div><div class="ln" style="width:70%"></div><div class="ln" style="width:45%"></div></div>
+      <div class="lyr qr"></div>
+      <div class="lyr pts"><small>نقاط الولاء</small><b class="num">1,250</b><div class="dots"><i></i><i></i><i></i><i></i><i class="o"></i></div></div>
+      <div class="lyr msg">تم حجز موعدك ✓<span>مساعد واتساب · الآن</span></div>
+    </div></div>
     <span class="tag">أتمتة · شاشات متابعة · مواقع</span>
     <h1>الشغل اليدوي يكلّفك <span class="gt">أكثر مما تتوقع</span></h1>
     <p>احسبه بنفسك في دقيقة: حرّك المؤشرات وشوف كم يكلّفك كل شهر. وبعدها نحوّل هالشغل إلى أنظمة تشتغل وحدها، وتوفّر عليك المبلغ اللي تشوفه.</p>
@@ -678,6 +727,26 @@
   }
   function onInd(e){ if (e.target.closest && e.target.closest('.ind')) hit(e); }
   if (!counted()) { document.addEventListener('input', function(e){ if (e.target.type === 'range') hit(e); }, true); document.addEventListener('click', onInd, true); }
+})();
+</script>
+<script>
+// 3D tilt for cards + hero scene parallax (fine pointers only, respects reduced motion)
+(function(){
+  if (!matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.svc a,.plan').forEach(function(el){
+    el.addEventListener('pointermove', function(e){
+      var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      el.style.setProperty('--ry', ((x - .5) * 10).toFixed(2) + 'deg');
+      el.style.setProperty('--rx', ((.5 - y) * 8).toFixed(2) + 'deg');
+      el.style.setProperty('--gx', (x * 100).toFixed(0) + '%'); el.style.setProperty('--gy', (y * 100).toFixed(0) + '%');
+    });
+    el.addEventListener('pointerleave', function(){ el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); });
+  });
+  var st = document.getElementById('stage');
+  if (st) window.addEventListener('pointermove', function(e){
+    st.style.setProperty('--sx', ((e.clientX / innerWidth - .5) * 14).toFixed(2) + 'deg');
+    st.style.setProperty('--sy', ((.5 - e.clientY / innerHeight) * 10).toFixed(2) + 'deg');
+  }, { passive: true });
 })();
 </script>
 </body>
