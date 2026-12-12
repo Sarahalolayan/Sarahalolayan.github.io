@@ -333,11 +333,14 @@
   .pl .btn{justify-self:start;margin-top:4px}
   .top-promo{display:block;text-align:center;padding:7px 12px;font-size:14.5px;font-weight:700;color:#fff;background:var(--grad)}
   .top-promo:hover{filter:brightness(1.08)}
+  .promo-over .top-promo,.promo-over .promo,.promo-over .pl .pr b{display:none}
+  .promo-over .pl .pr s{text-decoration:none;color:var(--accent);font-size:30px;font-weight:800;line-height:1.1}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-<a class="top-promo" href="#pricing">عرض الإطلاق: خصم 20% على كل الخدمات ←</a>
+<script>if(new Date()>=new Date("2027-01-01T00:00:00+03:00"))document.documentElement.classList.add("promo-over")</script>
+<a class="top-promo" href="#pricing">عرض نهاية السنة: خصم 20% على كل الخدمات حتى 31 ديسمبر ←</a>
 <header><div class="wrap hdr">
   <a class="brand" href="/" aria-label="Agentiq، الصفحة الرئيسية"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 L10 3.5 L16 17"/><circle cx="7" cy="12.2" r="1.5" fill="currentColor" stroke="none"/><circle cx="13" cy="12.2" r="1.5" fill="currentColor" stroke="none"/><path d="M8.6 12.2 H11.4" stroke-width="1.5"/></svg></i><span lang="en">Agentiq</span></a>
   <nav class="links" aria-label="الأقسام"><a href="#services">الخدمات</a><a href="#calc">الحاسبة</a><a href="#pricing">الأسعار</a><a href="#work">أعمالنا</a><a href="#faq">الأسئلة</a></nav>
@@ -474,7 +477,7 @@
       <div class="field">
         <div class="f-top"><label for="inv">تكلفة الأتمتة (مرة واحدة)</label><output for="inv" id="o-inv"></output></div>
         <input type="range" id="inv" min="900" max="30000" step="100">
-        <span class="hint">أسعار خدماتنا تبدأ من 1,200 ر.س بعد خصم 20%</span>
+        <span class="hint">أسعار خدماتنا تبدأ من 1,200 ر.س بعد خصم نهاية السنة 20%</span>
       </div>
     </section>
 
@@ -522,7 +525,7 @@
 
 <section id="pricing">
     <div class="head"><div><span class="eyebrow">الأسعار</span><h2>كل خدمة بسعرها، والسعر نهائي</h2></div><p>تدفع مرة وحدة، والحسابات كلها باسمك. ومع كل خدمة تدريب لفريقك ودليل مكتوب ودعم 30 يوم.</p></div>
-    <div class="promo"><b>خصم 20%</b><span>عرض الإطلاق على سعر الإعداد لكل الخدمات، لفترة محدودة.</span></div>
+    <div class="promo"><b>خصم 20%</b><span>عرض نهاية السنة على سعر الإعداد لكل الخدمات، ساري حتى 31 ديسمبر 2026.</span></div>
     <div class="pls">
       <article class="pl"><h3>مساعد واتساب</h3><p>يرد على عملائك 24 ساعة ويحجز ويستقبل الطلبات</p><div class="pr"><s class="num">2,500</s><b class="num">2,000</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
       <article class="pl"><h3>منيو إلكتروني</h3><p>منيو QR بالصور والأسعار، تعدّله بنفسك</p><div class="pr"><s class="num">1,500</s><b class="num">1,200</b><small>ر.س · يبدأ من</small></div><a class="btn" href="https://wa.me/966557912466?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D9%86%D9%8A%D9%88%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%AE%D8%B5%D9%85%2020%25" target="_blank" rel="noopener">اطلب الخدمة</a></article>
