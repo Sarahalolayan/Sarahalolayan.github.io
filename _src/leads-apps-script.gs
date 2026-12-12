@@ -1,5 +1,5 @@
 /**
- * Agentiq — calculator leads.
+ * AMMAD — calculator leads.
  * Paste into a Google Sheet: Extensions > Apps Script, then Deploy > New deployment > Web app
  * (Execute as: Me, Who has access: Anyone). Put the web app URL in assets/agentiq-config.js.
  *
@@ -59,7 +59,7 @@ function doPost(e) {
   const f = (x) => Number(r(x)).toLocaleString('en-US');
   const report = en ? reportEn_(v, INDUSTRY_EN[ind], f, before, after, saveMonth, saveYear, hoursSaved, roi, payback)
                     : reportAr_(v, INDUSTRY[ind], f, before, after, saveMonth, saveYear, hoursSaved, roi, payback);
-  MailApp.sendEmail({ to: email, subject: report.subject, htmlBody: report.html, body: report.text, name: 'Agentiq' });
+  MailApp.sendEmail({ to: email, subject: report.subject, htmlBody: report.html, body: report.text, name: 'AMMAD' });
 
   if (NOTIFY_OWNER) {
     MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
@@ -100,7 +100,7 @@ function reportAr_(v, ind, f, before, after, saveMonth, saveYear, hoursSaved, ro
     ['العائد', 'كل ريال يرجع ' + roi.toFixed(1) + ' ريال خلال سنة · تسترد التكلفة في ' + (payback < 1 ? 'أقل من شهر' : payback.toFixed(1) + ' شهر')],
   ];
   const html = '<div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;color:#1A1B2E;max-width:560px">'
-    + '<p style="font-size:15px">هذا تقرير تكلفة الشغل اليدوي اللي طلبته من حاسبة Agentiq.</p>'
+    + '<p style="font-size:15px">هذا تقرير تكلفة الشغل اليدوي اللي طلبته من حاسبة AMMAD.</p>'
     + '<div style="background:linear-gradient(120deg,#00A890,#5B4BFF);color:#fff;border-radius:14px;padding:18px 20px;margin:14px 0">'
     + '<div style="font-size:14px">التوفير السنوي المتوقع</div><div style="font-size:30px;font-weight:bold">' + f(saveYear) + ' ر.س</div>'
     + '<div style="font-size:14px">يعني ' + f(saveMonth) + ' ر.س كل شهر</div></div>'
@@ -108,8 +108,8 @@ function reportAr_(v, ind, f, before, after, saveMonth, saveYear, hoursSaved, ro
     + rows.map((x) => '<tr><td style="padding:8px;border-bottom:1px solid #E6E8F2;color:#6B7090;width:38%">' + x[0] + '</td><td style="padding:8px;border-bottom:1px solid #E6E8F2">' + x[1] + '</td></tr>').join('')
     + '</table><p style="font-size:13px;color:#6B7090">أرقام تقديرية ومتحفّظة. النتيجة الفعلية نحسبها معك في الاستشارة.</p>'
     + '<p><a href="' + WHATSAPP + '" style="display:inline-block;background:#5B4BFF;color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:bold">احجز استشارة مجانية</a></p>'
-    + '<p style="font-size:13px;color:#6B7090">Agentiq · https://sarahalolayan.github.io</p></div>';
-  const text = 'تقرير تكلفة الشغل اليدوي (Agentiq)\nالتوفير السنوي المتوقع: ' + f(saveYear) + ' ر.س\n'
+    + '<p style="font-size:13px;color:#6B7090">AMMAD · https://sarahalolayan.github.io</p></div>';
+  const text = 'تقرير تكلفة الشغل اليدوي (AMMAD)\nالتوفير السنوي المتوقع: ' + f(saveYear) + ' ر.س\n'
     + rows.map((x) => x[0] + ': ' + x[1]).join('\n') + '\n\nللاستشارة المجانية: ' + WHATSAPP;
   return { subject: 'تقريرك: توفير متوقع ' + f(saveYear) + ' ر.س بالسنة', html: html, text: text };
 }
@@ -125,7 +125,7 @@ function reportEn_(v, ind, f, before, after, saveMonth, saveYear, hoursSaved, ro
     ['Return', 'Every riyal returns ' + roi.toFixed(1) + ' in a year · pays back in ' + (payback < 1 ? 'under a month' : payback.toFixed(1) + ' months')],
   ];
   const html = '<div style="font-family:Arial,sans-serif;color:#1A1B2E;max-width:560px">'
-    + '<p style="font-size:15px">Here is the manual work cost report you requested from the Agentiq calculator.</p>'
+    + '<p style="font-size:15px">Here is the manual work cost report you requested from the AMMAD calculator.</p>'
     + '<div style="background:linear-gradient(120deg,#00A890,#5B4BFF);color:#fff;border-radius:14px;padding:18px 20px;margin:14px 0">'
     + '<div style="font-size:14px">Expected yearly savings</div><div style="font-size:30px;font-weight:bold">SAR ' + f(saveYear) + '</div>'
     + '<div style="font-size:14px">That is SAR ' + f(saveMonth) + ' every month</div></div>'
@@ -133,8 +133,8 @@ function reportEn_(v, ind, f, before, after, saveMonth, saveYear, hoursSaved, ro
     + rows.map((x) => '<tr><td style="padding:8px;border-bottom:1px solid #E6E8F2;color:#6B7090;width:38%">' + x[0] + '</td><td style="padding:8px;border-bottom:1px solid #E6E8F2">' + x[1] + '</td></tr>').join('')
     + '</table><p style="font-size:13px;color:#6B7090">Conservative estimates. We work out the real figure with you in the consultation.</p>'
     + '<p><a href="' + WHATSAPP + '" style="display:inline-block;background:#5B4BFF;color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:bold">Book a free consultation</a></p>'
-    + '<p style="font-size:13px;color:#6B7090">Agentiq · https://sarahalolayan.github.io/en/</p></div>';
-  const text = 'Manual work cost report (Agentiq)\nExpected yearly savings: SAR ' + f(saveYear) + '\n'
+    + '<p style="font-size:13px;color:#6B7090">AMMAD · https://sarahalolayan.github.io/en/</p></div>';
+  const text = 'Manual work cost report (AMMAD)\nExpected yearly savings: SAR ' + f(saveYear) + '\n'
     + rows.map((x) => x[0] + ': ' + x[1]).join('\n') + '\n\nFree consultation: ' + WHATSAPP;
   return { subject: 'Your report: SAR ' + f(saveYear) + ' expected yearly savings', html: html, text: text };
 }

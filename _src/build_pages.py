@@ -68,7 +68,7 @@ STEPS = [('جلسة فهم', 'نفهم نشاطك والمشكلة التي تر
 
 SERVICES = [
  dict(slug='dashboards', icon='dash', name='شاشات متابعة الأرقام',
-   title='شاشات متابعة الأرقام | Agentiq',
+   title='شاشات متابعة الأرقام | AMMAD',
    desc='شاشة متابعة حية لمبيعاتك وطلباتك وأهم أرقام عملك، تتحدّث تلقائياً من أنظمتك وترسل لك تنبيهاً وملخصاً يومياً.',
    h1='أرقام عملك في شاشة واحدة، تتحدّث وحدها',
    lead='نربط الأنظمة التي تستخدمها اليوم، ونعرض أهم أرقامك مع مقارنتها بالأمس وبالهدف، ونرسل لك تنبيهاً فور حدوث أي خلل.',
@@ -81,7 +81,7 @@ SERVICES = [
         ('هل أحتاج جهازاً أو برنامجاً خاصاً؟', 'لا. الشاشة تفتح من المتصفح على الكمبيوتر أو الجوال.'),
         ('كم مرة تتحدّث الأرقام؟', 'حسب حاجتك: كل دقيقة، أو كل ساعة، أو مرة يومياً.')]),
  dict(slug='automation', icon='auto', name='أتمتة المهام المتكررة',
-   title='أتمتة المهام المتكررة | Agentiq',
+   title='أتمتة المهام المتكررة | AMMAD',
    desc='نجعل المهام اليومية المتكررة تُنجز وحدها: نقل البيانات بين الأنظمة، التقارير المجدولة، الطلبات والموافقات، والتنبيهات.',
    h1='المهام التي تكررها كل يوم، تُنجز وحدها',
    lead='أي مهمة لها نفس الخطوات كل مرة يمكن أن تعمل تلقائياً: تسجيل الطلبات، نسخ البيانات، إعداد التقارير، ومتابعة الموافقات.',
@@ -94,7 +94,7 @@ SERVICES = [
         ('هل تتوقف الأتمتة إذا تغيّر شيء؟', 'نراقبها ونرسل تنبيهاً عند أي خطأ، ونعدّلها إذا تغيّرت طريقة عملك.'),
         ('هل يحتاج فريقي تدريباً؟', 'تدريب قصير فقط، لأن أغلب الأتمتة تعمل في الخلفية بدون تدخل.')]),
  dict(slug='websites', icon='web', name='المواقع الإلكترونية وصفحات الحجز',
-   title='مواقع إلكترونية وصفحات حجز | Agentiq',
+   title='مواقع إلكترونية وصفحات حجز | AMMAD',
    desc='مواقع عربية سريعة بتصميم خاص، تعمل على الجوال، مع معرض أعمال ونموذج حجز أو طلب سعر يصلك على واتساب.',
    h1='موقع يعرض نشاطك ويحوّل الزائر إلى طلب',
    lead='نصمم موقعاً عربياً سريعاً بهويتك، يعمل على الجوال قبل الكمبيوتر، ويوصل لك طلبات الحجز والأسعار جاهزة على واتساب.',
@@ -107,7 +107,7 @@ SERVICES = [
         ('هل يظهر الموقع في بحث Google؟', 'نجهّز الموقع بأساسيات الظهور في محركات البحث وصورة المشاركة في وسائل التواصل.'),
         ('هل تربطون دومين باسمي؟', 'نعم، نربط الموقع بالدومين الذي تختاره.')]),
  dict(slug='process', icon='org', name='تنظيم الإجراءات والصلاحيات',
-   title='تنظيم الإجراءات والصلاحيات | Agentiq',
+   title='تنظيم الإجراءات والصلاحيات | AMMAD',
    desc='نوثّق خطوات العمل ونبسّطها، ونحدد من يرى ماذا من البيانات، ونتابع الالتزام بتقارير دورية، قبل أي أتمتة.',
    h1='طريقة عمل واضحة، يعرف فيها كل شخص دوره',
    lead='قبل أتمتة أي شيء نرتّب طريقة العمل نفسها: نوثّق الخطوات، ونكتشف التأخير والتكرار، ونضع قواعد واضحة للصلاحيات والبيانات.',
@@ -138,7 +138,7 @@ def head(lang, title, desc, path, alt_path=None, extra=''):
 <meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14122A" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{FAVICON}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Agentiq"><meta property="og:locale" content="{'ar_SA' if lang=='ar' else 'en_US'}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AMMAD"><meta property="og:locale" content="{'ar_SA' if lang=='ar' else 'en_US'}">
 <meta property="og:url" content="{SITE}{path}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITE}/og.png"><meta name="twitter:card" content="summary_large_image">
 {FONTS}
@@ -153,7 +153,7 @@ def nav_ar(current=''):
     links = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <nav class="nav"><div class="wrap nav-in">
-  <a class="brand" href="/" aria-label="Agentiq، الصفحة الرئيسية">{MARK}<span lang="en">Agentiq</span></a>
+  <a class="brand" href="/" aria-label="عَمَّد، الصفحة الرئيسية">{MARK}<span><span lang="en">AMMAD</span> | عَمَّد</span></a>
   <div class="links" id="links">{links}</div>
   <div class="nav-r"><a class="lang" href="/en/" lang="en" hreflang="en">EN</a><a class="btn primary sm" href="/#cta">ابدأ مشروعك</a>
     <button class="icon-btn" id="theme" type="button" aria-label="تبديل الوضع الفاتح والداكن">{MOON}</button>
@@ -161,7 +161,7 @@ def nav_ar(current=''):
 </div></nav>'''
 
 def foot_ar():
-    return f'''<footer class="wrap"><span>© <span class="num" id="year">2026</span> <span lang="en">Agentiq</span></span><span><a href="/">الرئيسية</a> · <a href="/hours/">حاسبة التوفير</a> · <a href="/en/" lang="en">English</a></span></footer>
+    return f'''<footer class="wrap"><span>© <span class="num" id="year">2026</span> <span lang="en">AMMAD</span></span><span><a href="/">الرئيسية</a> · <a href="/hours/">حاسبة التوفير</a> · <a href="/en/" lang="en">English</a></span></footer>
 <a class="fab" href="https://wa.me/{WA}" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">{WA_ICON}<span>واتساب</span></a>
 <script src="/assets/site.js" defer></script>
 </body></html>
@@ -170,8 +170,8 @@ def foot_ar():
 def service_page(sv):
     path = f'/services/{sv["slug"]}/'
     ld = {"@context": "https://schema.org", "@type": "Service", "name": sv['name'], "description": sv['desc'], "areaServed": "SA",
-          "provider": {"@type": "Organization", "name": "Agentiq", "url": SITE + "/"}, "url": SITE + path}
-    msg = f'السلام عليكم، أرغب بخدمة «{sv["name"]}» من Agentiq.'
+          "provider": {"@type": "Organization", "name": "AMMAD", "url": SITE + "/"}, "url": SITE + path}
+    msg = f'السلام عليكم، أرغب بخدمة «{sv["name"]}» من AMMAD.'
     fit = ''.join(f'<li>{esc(x)}</li>' for x in sv['fit'])
     gets = ''.join(f'<div class="tile"><h3><span class="ic">{icon(k)}</span>{esc(t)}</h3><p>{esc(p)}</p></div>' for k, t, p in sv['gets'])
     uses = ''.join(f'<li>{esc(x)}</li>' for x in sv['uses'])
@@ -229,8 +229,8 @@ EN_FAQ = [
 ]
 def en_page():
     path = '/en/'
-    msg = 'Hello, I would like to discuss a project with Agentiq.'
-    ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Agentiq", "url": SITE + "/en/", "telephone": "+" + WA, "areaServed": "SA",
+    msg = 'Hello, I would like to discuss a project with AMMAD.'
+    ld = {"@context": "https://schema.org", "@type": "Organization", "name": "AMMAD", "url": SITE + "/en/", "telephone": "+" + WA, "areaServed": "SA",
           "description": "Live dashboards, automation of repetitive tasks, websites with booking forms, and process design."}
     svc = ''.join(f'''<article class="tile"><h3><span class="ic">{icon(k)}</span>{t}</h3><p>{p}</p><p style="font-size:14px;color:var(--ink)"><b style="color:var(--accent)">Good fit if</b> {fit}</p>
       <ul class="checks" style="font-size:14px">{''.join(f"<li>{x}</li>" for x in gets)}</ul><a href="{url}" hreflang="ar" style="font-weight:500;text-decoration:none">Details (Arabic) →</a></article>''' for k, t, p, fit, gets, url in EN_SERVICES)
@@ -238,11 +238,11 @@ def en_page():
     steps_en = [('Discovery', 'We learn your business and the numbers that matter.'), ('Design', 'You approve the screens, alerts and reports before we build.'), ('Build & test', 'We build and test on your real data.'), ('Launch & support', 'We launch, train your team and stay on for changes.')]
     steps = ''.join(f'<li><span class="n">0{i+1}</span><h3>{t}</h3><p>{p}</p></li>' for i, (t, p) in enumerate(steps_en))
     faq = ''.join(f'<details class="faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in EN_FAQ)
-    return head('en', 'Agentiq | Live dashboards, automation and websites', 'Agentiq builds live dashboards for your business numbers, automates repetitive tasks, and designs websites with booking forms. Based in Riyadh, Saudi Arabia.', path, alt_path='/',
+    return head('en', 'AMMAD | Live dashboards, automation and websites', 'AMMAD builds live dashboards for your business numbers, automates repetitive tasks, and designs websites with booking forms. Based in Riyadh, Saudi Arabia.', path, alt_path='/',
                 extra=f'<script type="application/ld+json">{json.dumps(ld)}</script>') + f'''
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav"><div class="wrap nav-in">
-  <a class="brand" href="/en/" aria-label="Agentiq home">{MARK}<span>Agentiq</span></a>
+  <a class="brand" href="/en/" aria-label="AMMAD home">{MARK}<span>AMMAD</span></a>
   <div class="links" id="links"><a href="/en/calculator/">Calculator</a><a href="#services">Services</a><a href="#work">Work</a><a href="#how">How we work</a><a href="#faq">FAQ</a></div>
   <div class="nav-r"><a class="lang" href="/" lang="ar" hreflang="ar">عربي</a><a class="btn primary sm" href="#contact">Start a project</a>
     <button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark mode">{MOON}</button>
@@ -266,7 +266,7 @@ def en_page():
   <div class="band" id="contact"><div><h2>Let's start your project</h2><p>Send us a short description of what you need on WhatsApp, and we will reply with a first outline and next steps. Phone: <span class="num">+966 55 791 2466</span></p></div>
     <div class="cta-row"><a class="btn" href="{wa(msg)}" target="_blank" rel="noopener">{WA_ICON}Message us on WhatsApp</a><a class="btn ghost" href="tel:+{WA}">Call us</a></div></div>
 </main>
-<footer class="wrap"><span>© <span class="num" id="year">2026</span> Agentiq · Riyadh, Saudi Arabia</span><span><a href="/" lang="ar">العربية</a> · <a href="/hours/" lang="ar">Savings calculator (Arabic)</a></span></footer>
+<footer class="wrap"><span>© <span class="num" id="year">2026</span> AMMAD · Riyadh, Saudi Arabia</span><span><a href="/" lang="ar">العربية</a> · <a href="/hours/" lang="ar">Savings calculator (Arabic)</a></span></footer>
 <a class="fab" href="{wa(msg)}" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">{WA_ICON}<span>WhatsApp</span></a>
 <script src="/assets/site.js" defer></script>
 </body></html>
