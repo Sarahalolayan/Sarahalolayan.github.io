@@ -233,7 +233,7 @@
       <div class="field">
         <div class="f-top"><label for="inv">Automation cost (one-off)</label><output for="inv" id="o-inv"></output></div>
         <input type="range" id="inv" min="900" max="30000" step="100">
-        <span class="hint">Our plans: Starter SAR 900 · Growth SAR 3,000 · Complete SAR 5,200</span>
+        <span class="hint">Our services start from SAR 1,200 after the 20% launch discount</span>
       </div>
     </section>
 
@@ -299,11 +299,11 @@
 
   // typical starting numbers per field of work
   const PRESETS = {
-    store:    { emp: 3,  hrs: 10, rate: 40, err: 6,  errc: 100, auto: 45, inv: 3000 },
-    clinic:   { emp: 4,  hrs: 8,  rate: 50, err: 4,  errc: 200, auto: 40, inv: 3000 },
-    realty:   { emp: 4,  hrs: 8,  rate: 55, err: 3,  errc: 300, auto: 40, inv: 3000 },
-    food:     { emp: 5,  hrs: 5,  rate: 30, err: 8,  errc: 60,  auto: 35, inv: 900 },
-    services: { emp: 6,  hrs: 8,  rate: 60, err: 5,  errc: 250, auto: 45, inv: 5200 },
+    store:    { emp: 3,  hrs: 10, rate: 40, err: 6,  errc: 100, auto: 45, inv: 3600 },
+    clinic:   { emp: 4,  hrs: 8,  rate: 50, err: 4,  errc: 200, auto: 40, inv: 3600 },
+    realty:   { emp: 4,  hrs: 8,  rate: 55, err: 3,  errc: 300, auto: 40, inv: 2400 },
+    food:     { emp: 5,  hrs: 5,  rate: 30, err: 8,  errc: 60,  auto: 35, inv: 1200 },
+    services: { emp: 6,  hrs: 8,  rate: 60, err: 5,  errc: 250, auto: 45, inv: 4800 },
   };
   const ids = ['emp', 'hrs', 'rate', 'err', 'errc', 'auto', 'inv'];
   const el = Object.fromEntries(ids.map((k) => [k, $('#' + k)]));
