@@ -24,7 +24,7 @@ var CALC_SHOW_FROM = 50;
 
 // Year-end offer banner on every page (the home page has its own). Disappears automatically on 1 Jan 2027 (Riyadh time).
 (function(){
-  if (new Date() >= new Date('2027-01-01T00:00:00+03:00')) return;
+  if (new Date() >= new Date('2027-01-01T00:00:00+03:00')) { document.documentElement.classList.add('promo-over'); return; }
   function add(){
     if (document.querySelector('.top-promo')) return;
     var en = document.documentElement.lang === 'en';

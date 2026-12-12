@@ -8,8 +8,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Readex+Pro:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">')
 FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235B47E0'/%3E%3Cpath d='M9 25 L16 8 L23 25' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
 MARK = '<span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 L10 3.5 L16 17"/><circle cx="7" cy="12.2" r="1.6" fill="currentColor" stroke="none"/><circle cx="13" cy="12.2" r="1.6" fill="currentColor" stroke="none"/><path d="M8.6 12.2 H11.4" stroke-width="1.6"/></svg></span>'
-MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>'
-BURGER = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+MOON = '<svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>'
+BURGER = '<svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
 WA_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg>'
 ICONS = {
  'dash': '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
@@ -23,6 +23,10 @@ ICONS = {
  'chat': '<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/>',
  'lock': '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
  'eye': '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+ 'qr': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/>',
+ 'star': '<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>',
+ 'gift': '<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8S10.5 3 8 4.5 9.5 8 12 8zM12 8s1.5-5 4-3.5S14.5 8 12 8z"/>',
+ 'globe': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
  'cal': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
 }
 def icon(k, size=18): return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[k]}</svg>'
@@ -67,8 +71,8 @@ STEPS = [('جلسة فهم', 'نفهم نشاطك والمشكلة التي تر
          ('البناء والاختبار', 'نبني ونختبر على بياناتك الفعلية.'), ('التشغيل والدعم', 'نطلق وندرّب فريقك ونتابع بعد الإطلاق.')]
 
 SERVICES = [
- dict(slug='dashboards', icon='dash', name='لوحات بيانات حية',
-   title='لوحات بيانات حية | AMMAD',
+ dict(slug='dashboards', price=(1500, 1200), icon='dash', name='لوحات بيانات حية',
+   title='لوحات بيانات حية | عَمَّد',
    desc='شاشة متابعة حية لمبيعاتك وطلباتك وأهم أرقام عملك، تتحدّث تلقائياً من أنظمتك وترسل لك تنبيهاً وملخصاً يومياً.',
    h1='أرقام عملك في شاشة واحدة، تتحدّث وحدها',
    lead='نربط الأنظمة التي تستخدمها اليوم، ونعرض أهم أرقامك مع مقارنتها بالأمس وبالهدف، ونرسل لك تنبيهاً فور حدوث أي خلل.',
@@ -80,8 +84,8 @@ SERVICES = [
    faq=[('من أين تأتي الأرقام؟', 'من الأنظمة التي تستخدمها حالياً: ملفات Excel أو Google Sheets، متجر سلة أو زد، نظام نقاط البيع، أو قاعدة بيانات.'),
         ('هل أحتاج جهازاً أو برنامجاً خاصاً؟', 'لا. الشاشة تفتح من المتصفح على الكمبيوتر أو الجوال.'),
         ('كم مرة تتحدّث الأرقام؟', 'حسب حاجتك: كل دقيقة، أو كل ساعة، أو مرة يومياً.')]),
- dict(slug='automation', icon='auto', name='أتمتة العمليات وربط الأنظمة',
-   title='أتمتة العمليات وربط الأنظمة | AMMAD',
+ dict(slug='automation', price=(1500, 1200), icon='auto', name='أتمتة العمليات وربط الأنظمة',
+   title='أتمتة العمليات وربط الأنظمة | عَمَّد',
    desc='نجعل المهام اليومية المتكررة تُنجز وحدها: نقل البيانات بين الأنظمة، التقارير المجدولة، الطلبات والموافقات، والتنبيهات.',
    h1='المهام التي تكررها كل يوم، تُنجز وحدها',
    lead='أي مهمة لها نفس الخطوات كل مرة يمكن أن تعمل تلقائياً: تسجيل الطلبات، نسخ البيانات، إعداد التقارير، ومتابعة الموافقات.',
@@ -93,21 +97,21 @@ SERVICES = [
    faq=[('كيف أعرف أي مهامي تستحق الأتمتة؟', 'استخدم حاسبة تكلفة الأعمال اليدوية في موقعنا، أو نحددها معك في جلسة الفهم.'),
         ('هل تتوقف الأتمتة إذا تغيّر شيء؟', 'نراقبها ونرسل تنبيهاً عند أي خطأ، ونعدّلها إذا تغيّرت طريقة عملك.'),
         ('هل يحتاج فريقي تدريباً؟', 'تدريب قصير فقط، لأن أغلب الأتمتة تعمل في الخلفية بدون تدخل.')]),
- dict(slug='websites', icon='web', name='المواقع الإلكترونية وصفحات الحجز',
-   title='مواقع إلكترونية وصفحات حجز | AMMAD',
-   desc='مواقع عربية سريعة بتصميم خاص، تعمل على الجوال، مع معرض أعمال ونموذج حجز أو طلب سعر يصلك على واتساب.',
+ dict(slug='websites', price_html='<p class="price-line"><b class="num">950</b> ر.س موقع إلكتروني · <b class="num">2,500</b> ر.س موقع ثلاثي الأبعاد 3D</p>', icon='web', name='المواقع الإلكترونية و3D',
+   title='مواقع إلكترونية ومواقع 3D | عَمَّد',
+   desc='موقع إلكتروني بـ950 ر.س أو موقع ثلاثي الأبعاد 3D بـ2,500 ر.س: تصميم عربي بهويتك، يعمل على الجوال، مع معرض أعمال ونموذج حجز أو طلب سعر يصلك على واتساب.',
    h1='موقع يعرض نشاطك ويحوّل الزائر إلى طلب',
    lead='نصمم موقعاً عربياً سريعاً بهويتك، يعمل على الجوال قبل الكمبيوتر، ويوصل لك طلبات الحجز والأسعار جاهزة على واتساب.',
    fit=['ليس لديك موقع، أو موقعك قديم ولا يعمل جيداً على الجوال', 'تصلك الطلبات متفرقة في الرسائل بدون تفاصيل', 'تريد معرضاً لأعمالك أو منتجاتك يمكنك مشاركته', 'تحتاج صفحة واحدة لحملة إعلانية'],
    gets=[('web', 'تصميم خاص بهويتك', 'بدون قوالب مكررة، بألوانك وخطوطك.'), ('phone', 'يعمل على الجوال أولاً', 'لأن أغلب زوارك يفتحون من الجوال.'),
-         ('chat', 'حجز وطلب سعر عبر واتساب', 'نموذج يجمع التفاصيل ويرسلها لك جاهزة.'), ('eye', 'معرض لأعمالك', 'صور وأمثلة تعرض جودة عملك.')],
+         ('chat', 'حجز وطلب سعر عبر واتساب', 'نموذج يجمع التفاصيل ويرسلها لك جاهزة.'), ('globe', 'خيار ثلاثي الأبعاد 3D', 'عمق وحركة تلفت الانتباه وتميّزك عن غيرك.')],
    uses=['استديو تصوير مع معرض أعمال ونموذج حجز جلسة', 'مطعم أو مقهى مع المنيو ورابط الطلب', 'عيادة أو مركز مع حجز موعد', 'صفحة هبوط لحملة إعلانية'],
    example=('نموذج لعميل', 'موقع استديو تصوير', 'عدسة تنفتح مع التمرير، ومعرض أعمال بصور كاملة الشاشة، ونموذج حجز يرسل الطلب على واتساب.', SITE + '/demos/studio/', 'افتح الموقع ↗'),
    faq=[('هل يمكنني تعديل المحتوى بنفسي؟', 'نعم، نسلّمك طريقة بسيطة لتعديل النصوص والصور، أو نتولى التعديلات عنك.'),
         ('هل يظهر الموقع في بحث Google؟', 'نجهّز الموقع بأساسيات الظهور في محركات البحث وصورة المشاركة في وسائل التواصل.'),
         ('هل تربطون دومين باسمي؟', 'نعم، نربط الموقع بالدومين الذي تختاره.')]),
- dict(slug='process', icon='org', name='تنظيم الإجراءات والصلاحيات',
-   title='تنظيم الإجراءات والصلاحيات | AMMAD',
+ dict(slug='process', price=(3000, 2400), icon='org', name='تنظيم الإجراءات والصلاحيات',
+   title='تنظيم الإجراءات والصلاحيات | عَمَّد',
    desc='نوثّق خطوات العمل ونبسّطها، ونحدد من يرى ماذا من البيانات، ونتابع الالتزام بتقارير دورية، قبل أي أتمتة.',
    h1='طريقة عمل واضحة، يعرف فيها كل شخص دوره',
    lead='قبل أتمتة أي شيء نرتّب طريقة العمل نفسها: نوثّق الخطوات، ونكتشف التأخير والتكرار، ونضع قواعد واضحة للصلاحيات والبيانات.',
@@ -137,7 +141,7 @@ def head(lang, title, desc, path, alt_path=None, extra=''):
 <link rel="canonical" href="{SITE}{path}">{alts}
 <meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14122A" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="website"><meta property="og:site_name" content="AMMAD"><meta property="og:locale" content="{'ar_SA' if lang=='ar' else 'en_US'}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{'AMMAD | عَمَّد' if lang=='ar' else 'AMMAD'}"><meta property="og:locale" content="{'ar_SA' if lang=='ar' else 'en_US'}">
 <meta property="og:url" content="{SITE}{path}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITE}/og.png"><meta name="twitter:card" content="summary_large_image">
 {FONTS}
@@ -160,7 +164,7 @@ def nav_ar(current=''):
 </div></nav>'''
 
 def foot_ar():
-    return f'''<footer class="wrap"><span>© <span class="num" id="year">2026</span> <span lang="en">AMMAD</span></span><span><a href="/">الرئيسية</a> · <a href="/hours/">حاسبة التوفير</a> · <a href="/en/" lang="en">English</a></span></footer>
+    return f'''<footer class="wrap"><span>© <span class="num" id="year">2026</span> عَمَّد (<span lang="en">AMMAD</span>)</span><span><a href="/">الرئيسية</a> · <a href="/hours/">حاسبة التوفير</a> · <a href="/en/" lang="en">English</a></span></footer>
 <a class="fab" href="https://wa.me/{WA}" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">{WA_ICON}<span>واتساب</span></a>
 <script src="/assets/site.js" defer></script>
 </body></html>
@@ -169,7 +173,7 @@ def foot_ar():
 def service_page(sv):
     path = f'/services/{sv["slug"]}/'
     ld = {"@context": "https://schema.org", "@type": "Service", "name": sv['name'], "description": sv['desc'], "areaServed": "SA",
-          "provider": {"@type": "Organization", "name": "AMMAD", "url": SITE + "/"}, "url": SITE + path}
+          "provider": {"@type": "Organization", "name": "AMMAD", "alternateName": "عَمَّد", "url": SITE + "/"}, "url": SITE + path}
     msg = f'السلام عليكم، أرغب بخدمة «{sv["name"]}» من AMMAD.'
     fit = ''.join(f'<li>{esc(x)}</li>' for x in sv['fit'])
     gets = ''.join(f'<div class="tile"><h3><span class="ic">{icon(k)}</span>{esc(t)}</h3><p>{esc(p)}</p></div>' for k, t, p in sv['gets'])
@@ -275,5 +279,85 @@ def write(rel, text):
     p = os.path.join(ROOT, rel); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(text); print('wrote', rel, len(text))
 
-for sv in SERVICES: write(f'services/{sv["slug"]}/index.html', service_page(sv))
-write('en/index.html', en_page())
+
+ART['whatsapp-bot'] = '''<svg viewBox="0 0 320 190" aria-hidden="true"><rect x="10" y="10" width="300" height="170" rx="12" fill="var(--sunk)" stroke="var(--line)"/>
+  <rect x="24" y="22" width="272" height="26" rx="8" fill="var(--accent)" opacity=".9"/><circle cx="278" cy="35" r="7" fill="#fff" opacity=".9"/><text x="264" y="39" text-anchor="end" font-size="11" fill="#fff" font-family="IBM Plex Sans Arabic">مساعد المتجر · متصل</text>
+  <rect x="150" y="58" width="146" height="28" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="286" y="76" text-anchor="end" font-size="11" fill="var(--ink)" font-family="IBM Plex Sans Arabic">عندكم موعد بكرة العصر؟</text>
+  <rect x="24" y="94" width="176" height="44" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="190" y="112" text-anchor="end" font-size="11" fill="var(--ink)" font-family="IBM Plex Sans Arabic">أهلاً! متاح 4:30 أو 6:00</text><text x="190" y="128" text-anchor="end" font-size="11" fill="var(--ink-2)" font-family="IBM Plex Sans Arabic">أي وقت يناسبك؟</text>
+  <rect x="226" y="146" width="70" height="24" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="261" y="162" text-anchor="middle" font-size="11" fill="var(--ink)" font-family="IBM Plex Sans Arabic">4:30</text>
+  <rect x="24" y="146" width="112" height="24" rx="12" fill="var(--surface)" stroke="var(--accent)"/><text x="80" y="162" text-anchor="middle" font-size="11" fill="var(--accent)" font-weight="700" font-family="IBM Plex Sans Arabic">✓ تم الحجز</text></svg>'''
+ART['digital-menu'] = '''<svg viewBox="0 0 320 190" aria-hidden="true"><rect x="10" y="10" width="300" height="170" rx="12" fill="var(--sunk)" stroke="var(--line)"/>
+  <rect x="176" y="18" width="104" height="156" rx="16" fill="var(--ink)"/><rect x="182" y="26" width="92" height="140" rx="11" fill="var(--surface)"/>
+  <text x="266" y="44" text-anchor="end" font-size="11" font-weight="700" fill="var(--ink)" font-family="IBM Plex Sans Arabic">المنيو</text>
+  <g font-family="IBM Plex Sans Arabic" font-size="10"><rect x="188" y="52" width="80" height="30" rx="6" fill="var(--sunk)"/><rect x="190" y="55" width="22" height="24" rx="5" fill="var(--accent-soft)"/><text x="262" y="65" text-anchor="end" fill="var(--ink)">لاتيه</text><text x="262" y="77" text-anchor="end" fill="var(--accent)">18 ر.س</text>
+  <rect x="188" y="88" width="80" height="30" rx="6" fill="var(--sunk)"/><rect x="190" y="91" width="22" height="24" rx="5" fill="var(--accent-soft)"/><text x="262" y="101" text-anchor="end" fill="var(--ink)">كرواسون</text><text x="262" y="113" text-anchor="end" fill="var(--accent)">14 ر.س</text>
+  <rect x="188" y="124" width="80" height="30" rx="6" fill="var(--sunk)"/><rect x="190" y="127" width="22" height="24" rx="5" fill="var(--accent-soft)"/><text x="262" y="137" text-anchor="end" fill="var(--ink)">تشيز كيك</text><text x="262" y="149" text-anchor="end" fill="var(--accent)">24 ر.س</text></g>
+  <g transform="translate(40 40)"><rect width="96" height="96" rx="12" fill="var(--surface)" stroke="var(--line)"/><g fill="var(--ink)"><rect x="12" y="12" width="22" height="22" rx="3"/><rect x="62" y="12" width="22" height="22" rx="3"/><rect x="12" y="62" width="22" height="22" rx="3"/><rect x="44" y="16" width="7" height="7"/><rect x="44" y="34" width="7" height="7"/><rect x="44" y="48" width="7" height="7"/><rect x="16" y="46" width="7" height="7"/><rect x="62" y="46" width="7" height="7"/><rect x="77" y="46" width="7" height="7"/><rect x="48" y="62" width="7" height="7"/><rect x="62" y="66" width="7" height="7"/><rect x="77" y="72" width="7" height="7"/><rect x="54" y="77" width="7" height="7"/></g><g fill="var(--surface)"><rect x="17" y="17" width="12" height="12" rx="2"/><rect x="67" y="17" width="12" height="12" rx="2"/><rect x="17" y="67" width="12" height="12" rx="2"/></g></g>
+  <text x="88" y="158" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="IBM Plex Sans Arabic">امسح من الطاولة</text></svg>'''
+ART['loyalty'] = '''<svg viewBox="0 0 320 190" aria-hidden="true"><rect x="10" y="10" width="300" height="170" rx="12" fill="var(--sunk)" stroke="var(--line)"/>
+  <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00806E"/><stop offset="1" stop-color="#5B4BFF"/></linearGradient></defs>
+  <rect x="70" y="30" width="200" height="118" rx="16" fill="url(#lg)"/>
+  <text x="254" y="56" text-anchor="end" font-size="11" fill="#fff" opacity=".9" font-family="IBM Plex Sans Arabic">بطاقة الولاء</text><text x="254" y="86" text-anchor="end" direction="ltr" font-size="26" font-weight="800" fill="#fff" font-family="IBM Plex Sans">1,250</text><text x="160" y="86" text-anchor="end" font-size="11" fill="#fff" opacity=".85" font-family="IBM Plex Sans Arabic">نقطة</text>
+  <g fill="#fff"><circle cx="96" cy="122" r="9"/><circle cx="122" cy="122" r="9"/><circle cx="148" cy="122" r="9"/><circle cx="174" cy="122" r="9"/></g><g fill="none" stroke="#fff" stroke-width="2" opacity=".7"><circle cx="200" cy="122" r="8"/><circle cx="226" cy="122" r="8"/></g>
+  <rect x="24" y="140" width="92" height="30" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="70" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="var(--accent)" font-family="IBM Plex Sans Arabic">+50 نقطة</text>
+  <rect x="196" y="140" width="100" height="30" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="246" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)" font-family="IBM Plex Sans Arabic">مكافأة جاهزة</text></svg>'''
+
+SERVICES[0:0] = [
+ dict(slug='whatsapp-bot', icon='chat', name='بوت واتساب بالذكاء الاصطناعي', price=(2500, 2000),
+   title='بوت واتساب بالذكاء الاصطناعي | عَمَّد',
+   desc='بوت واتساب ذكي يرد على عملائك 24 ساعة بالعربي، يحجز المواعيد ويستقبل الطلبات، ويحوّل المحادثة لموظف مع ملخص.',
+   h1='عملاؤك يلقون رد على واتساب، حتى وأنت مشغول',
+   lead='بوت واتساب يفهم العربي واللهجة، يجاوب الأسئلة المتكررة، ويحجز ويستقبل الطلبات، ويحوّل لك المحادثات المهمة مع ملخص جاهز.',
+   fit=['فريقك يرد على نفس الأسئلة في واتساب كل يوم', 'رسائل العملاء تتأخر أو تضيع بعد الدوام', 'تبي تستقبل حجوزات أو طلبات بدون موظف يرد على كل رسالة', 'عندك عروض تبي توصلها لعملائك بشكل منظم'],
+   gets=[('chat', 'ردود فورية 24 ساعة', 'يجاوب الأسئلة المتكررة بأسلوب منشأتك.'), ('cal', 'حجز وطلبات', 'يحجز الموعد أو يسجّل الطلب ويرسل لك التفاصيل.'),
+         ('link', 'تحويل لموظف', 'المحادثة المهمة توصل لموظف مع ملخص قصير.'), ('lock', 'رقم رسمي من Meta', 'على واتساب للأعمال، والحساب باسمك.')],
+   uses=['عيادة أو صالون يحجز المواعيد ويذكّر العميل قبلها', 'متجر يرد على أسئلة الشحن والمقاسات ويتابع الطلب', 'مطعم يستقبل الطلبات ويرسل المنيو', 'مكتب عقار يجمع طلبات العملاء ويحوّلها للمسوّق'],
+   example=('جرّبه بنفسك', 'شوف كيف يرد البوت', 'راسلنا على واتساب ونوريك مثالاً على بوت يرد ويحجز بنفس الطريقة اللي تبيها لمنشأتك.', 'WA', 'راسلنا ↗'),
+   faq=[('هل يفهم اللهجة السعودية؟', 'نعم، يفهم العربي الفصيح واللهجات، ونضبط أسلوب ردوده على طريقة منشأتك.'),
+        ('هل فيه رسوم من واتساب؟', 'Meta تحاسب على بعض المحادثات حسب نوعها، وتدفعها مباشرة لها. نوضح لك التقدير قبل البدء.'),
+        ('هل أقدر أرد بنفسي وقت ما أبي؟', 'نعم، تقدر تستلم أي محادثة في أي وقت، والبوت يوقف الرد عليها.')]),
+ dict(slug='digital-menu', icon='qr', name='منيو إلكتروني QR', price=(1500, 1200),
+   title='منيو إلكتروني QR | عَمَّد',
+   desc='منيو إلكتروني بالجوال عبر QR، بالصور والأسعار، عربي وإنجليزي، تعدّله بنفسك، مع طلب من الطاولة أو عبر واتساب.',
+   h1='منيو بالجوال، يفتح من QR وتعدّله بنفسك',
+   lead='العميل يمسح الرمز من الطاولة ويشوف أصنافك بالصور والأسعار، وتقدر تغيّر سعر أو توقف صنف خلال ثوانٍ بدون طباعة.',
+   fit=['تطبع المنيو من جديد كل ما تغيّر سعر أو صنف', 'تبي منيو بالعربي والإنجليزي بشكل مرتب', 'تبي العميل يطلب من الطاولة أو يرسل طلبه على واتساب', 'عندك أكثر من فرع وتبي منيو موحد'],
+   gets=[('qr', 'رمز QR جاهز للطباعة', 'للطاولات والواجهة والسفري.'), ('eye', 'أصناف بالصور والأسعار', 'مقسّمة بأقسام وسهلة التصفح بالجوال.'),
+         ('doc', 'تعديل بنفسك', 'غيّر الأسعار والأصناف في أي وقت.'), ('chat', 'طلب عبر واتساب', 'الطلب يوصلك مرتب برقم الطاولة.')],
+   uses=['مقهى يعرض المشروبات والحلويات مع الأسعار', 'مطعم بأكثر من قسم وإضافات للأصناف', 'محل حلويات أو مخبز يستقبل طلبات مسبقة', 'منيو موحد لعدة فروع'],
+   example=('نموذج', 'شوف نموذج منيو', 'راسلنا على واتساب ونرسل لك نموذج منيو تفتحه من جوالك وتشوف كيف بيظهر لعملائك.', 'WA', 'اطلب نموذج ↗'),
+   faq=[('هل يحتاج العميل تطبيق؟', 'لا. يفتح المنيو من كاميرا الجوال مباشرة بدون تحميل أي شيء.'),
+        ('هل أقدر أربطه بالدفع؟', 'نعم كإضافة. نربط الدفع الإلكتروني، ورسوم بوابة الدفع تدفعها لها مباشرة.'),
+        ('كم ياخذ وقت التجهيز؟', 'غالباً خلال أيام بعد ما توصلنا الأصناف والصور.')]),
+ dict(slug='loyalty', icon='star', name='نظام نقاط الولاء', price=(1500, 1200),
+   title='نظام نقاط الولاء | عَمَّد',
+   desc='نظام نقاط ولاء ومكافآت لعملائك بدون بطاقات ورقية: نقاط مع كل شراء أو زيارة، مكافآت تحددها، وتذكير تلقائي عبر واتساب.',
+   h1='عميلك يجمع نقاط ويرجع لك',
+   lead='بدل بطاقة الأختام الورقية، كل عميل له رصيد نقاط برقم جواله. يجمع مع كل شراء أو زيارة، ويوصله تذكير لما تقرب مكافأته.',
+   fit=['عندك عملاء يزورونك بشكل متكرر وتبي تزيد زياراتهم', 'تستخدم بطاقات أختام ورقية تضيع أو تتزوّر', 'تبي تعرف مين عملاؤك الدائمين', 'تبي ترسل عروض لعملائك بدل ما تنتظرهم'],
+   gets=[('star', 'نقاط برقم الجوال', 'بدون بطاقة ولا تطبيق للعميل.'), ('gift', 'مكافآت تحددها', 'مشروب مجاني، خصم، أو هدية بعد عدد زيارات.'),
+         ('chat', 'تذكير عبر واتساب', 'رسالة تلقائية لما تقرب المكافأة أو يطوّل العميل.'), ('dash', 'تقرير العملاء', 'مين الأكثر زيارة، ومين انقطع.')],
+   uses=['مقهى: المشروب العاشر مجاناً', 'صالون أو مغسلة سيارات: خصم بعد عدد زيارات', 'متجر: نقاط تتحول لخصم على الطلب الجاي', 'عيادة: مكافأة للعميل اللي يرشّح غيره'],
+   example=('اسألنا', 'نصمم البرنامج معك', 'راسلنا على واتساب ونقترح لك نظام نقاط ومكافآت يناسب نشاطك وعدد عملائك.', 'WA', 'راسلنا ↗'),
+   faq=[('هل يحتاج العميل يحمّل تطبيق؟', 'لا. النقاط مرتبطة برقم جواله، ويوصله رصيده على واتساب.'),
+        ('هل أقدر أغيّر المكافآت؟', 'نعم، تغيّر النقاط والمكافآت والعروض في أي وقت.'),
+        ('هل يرتبط بنظام نقاط البيع؟', 'إذا نظامك يدعم الربط نربطه، وإذا لا نسجّل النقاط من شاشة بسيطة عند الكاشير.')]),
+]
+_old_wa_example = service_page
+def service_page(sv):
+    out = _old_wa_example(sv)
+    msg = f'السلام عليكم، أرغب بخدمة «{sv["name"]}» من AMMAD.'
+    out = out.replace('href="WA" target="_blank" rel="noopener"', 'href="WA"').replace('href="WA"', f'href="{wa(msg)}" target="_blank" rel="noopener"')
+    if sv.get('price'):
+        old, new = sv['price']
+        line = f'<p class="price-line"><span class="was num">{old:,}</span> <b class="num offer">{new:,}</b> ر.س · يبدأ من <span class="tag-offer">عرض نهاية السنة</span></p>'
+    else:
+        line = sv.get('price_html', '')
+    if line:
+        out = out.replace('      <div class="cta-row"><a class="btn primary"', '      ' + line + '\n      <div class="cta-row"><a class="btn primary"', 1)
+    return out
+
+if __name__ == '__main__':
+    import sys
+    for sv in SERVICES: write(f'services/{sv["slug"]}/index.html', service_page(sv))
+    if '--en' in sys.argv: write('en/index.html', en_page())  # the English page is now edited by hand; regenerate only on purpose
