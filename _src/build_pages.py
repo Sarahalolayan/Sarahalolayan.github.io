@@ -153,7 +153,7 @@ def nav_ar(current=''):
     links = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <nav class="nav"><div class="wrap nav-in">
-  <a class="brand" href="/" aria-label="عَمَّد، الصفحة الرئيسية">{MARK}<span><span lang="en">AMMAD</span> | عَمَّد</span></a>
+  <a class="brand" href="/" aria-label="عَمَّد، الصفحة الرئيسية"><span><span lang="en">AMMAD</span> | عَمَّد</span></a>
   <div class="links" id="links">{links}</div>
   <div class="nav-r"><a class="lang" href="/en/" lang="en" hreflang="en">EN</a><a class="btn primary sm" href="/#cta">ابدأ مشروعك</a>
     <button class="icon-btn" id="theme" type="button" aria-label="تبديل الوضع الفاتح والداكن">{MOON}</button>
@@ -242,7 +242,7 @@ def en_page():
                 extra=f'<script type="application/ld+json">{json.dumps(ld)}</script>') + f'''
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav"><div class="wrap nav-in">
-  <a class="brand" href="/en/" aria-label="AMMAD home">{MARK}<span>AMMAD</span></a>
+  <a class="brand" href="/en/" aria-label="AMMAD home"><span>AMMAD</span></a>
   <div class="links" id="links"><a href="/en/calculator/">Calculator</a><a href="#services">Services</a><a href="#work">Work</a><a href="#how">How we work</a><a href="#faq">FAQ</a></div>
   <div class="nav-r"><a class="lang" href="/" lang="ar" hreflang="ar">عربي</a><a class="btn primary sm" href="#contact">Start a project</a>
     <button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark mode">{MOON}</button>
