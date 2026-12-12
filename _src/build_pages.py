@@ -137,7 +137,6 @@ def head(lang, title, desc, path, alt_path=None, extra=''):
 <link rel="canonical" href="{SITE}{path}">{alts}
 <meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14122A" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="{FAVICON}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="AMMAD"><meta property="og:locale" content="{'ar_SA' if lang=='ar' else 'en_US'}">
 <meta property="og:url" content="{SITE}{path}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITE}/og.png"><meta name="twitter:card" content="summary_large_image">
